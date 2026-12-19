@@ -1,0 +1,29 @@
+# Suggested additions to your EXISTING root .gitignore (merge, do not overwrite).
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.env
+.env.*
+!.env.example
+credentials.json
+models/
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.bin
+.cache/
+input/
+output/
+*.mp4
+*.avi
+*.mov
+*.zip
+*.log
+# The only committed videos are original, synthetic portfolio demonstrations.
+!docs/demo/source_animation.mp4
+!docs/demo/baseline_crop.mp4
+!docs/demo/guided_crop.mp4
+!docs/demo/comparison.mp4

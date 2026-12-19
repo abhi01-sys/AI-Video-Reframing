@@ -1,0 +1,31 @@
+{
+  "timestamp_utc": "2026-12-18T18:50:53.580866+00:00",
+  "phase": "130.2",
+  "test_modules": [
+    "reframing_web_app.test_formats",
+    "reframing_web_app.test_instructions",
+    "reframing_web_app.test_app",
+    "reframing_web_app.test_semantic",
+    "reframing_web_app.test_advanced",
+    "reframing_web_app.test_e2e",
+    "reframing_web_app.test_hardening",
+    "reframing_web_app.test_crop_first",
+    "reframing_web_app.test_review_selection"
+  ],
+  "python_tests_run": 40,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "python_passed": true,
+  "node_mock_dom": {
+    "status": "passed",
+    "stdout": "UI state test passed: review gating, applied values, stale rejection, parser error, manual mode, invalid size.\nScene-review UI state test passed: selecting track and manual box, gating, gap retry, rendering and cleanup.\n",
+    "stderr": ""
+  },
+  "seconds": 39.52777516200001,
+  "synthetic_fixture_tracking": true,
+  "real_yolo_clip_sam_inference_verified": false,
+  "real_browser_visual_verified": false,
+  "public_deployment_authorized": false,
+  "validation_passed": true
+}

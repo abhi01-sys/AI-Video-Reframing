@@ -1,0 +1,335 @@
+{
+  "phase": "122",
+  "protocol": "cached_detector_replay_v1",
+  "source_report_sha256": "d30a45e9ceae8a2f553dea6bf0ebb5b462a13581b7a6938811ed703e9c9d98f4",
+  "historical_integration_report_sha256": "abc6b4d18b785e035d5eb04de2e35635f5ba7102b60efc5c694f681c8b9df356",
+  "attempted_clips": 3,
+  "completed_clips": 3,
+  "reference_warning": "Tracker proxy is not independently annotated; adaptive shares scene primary reference.",
+  "timing_scopes_equivalent": false,
+  "reference_type": "shared_tracker_proxy",
+  "clip_summary": [
+    {
+      "clip": "Clip 1",
+      "frames": 162,
+      "reference_frames": 162,
+      "width": 1920,
+      "height": 1200,
+      "fps": "30"
+    },
+    {
+      "clip": "Clip 2",
+      "frames": 326,
+      "reference_frames": 326,
+      "width": 1920,
+      "height": 1140,
+      "fps": "30"
+    },
+    {
+      "clip": "Clip 3",
+      "frames": 363,
+      "reference_frames": 225,
+      "width": 1920,
+      "height": 1140,
+      "fps": "30"
+    }
+  ],
+  "aggregate": [
+    {
+      "reference_type": "shared_tracker_proxy",
+      "detector": "YOLO + ByteTrack",
+      "variant": "balanced_mixed",
+      "videos": 3,
+      "common_reference_frames": 99,
+      "mean_difference_pp": {
+        "video_count": 1,
+        "macro_mean": -0.7180186464174839
+      },
+      "candidate_visibility_pct": {
+        "video_count": 1,
+        "macro_mean": 93.42756394291611
+      },
+      "baseline_visibility_pct": {
+        "video_count": 1,
+        "macro_mean": 94.1455825893336
+      },
+      "candidate_motion_px": {
+        "video_count": 1,
+        "macro_mean": 7.0
+      },
+      "baseline_motion_px": {
+        "video_count": 1,
+        "macro_mean": 8.649484536082474
+      },
+      "candidate_crop_only_mean_pct": {
+        "video_count": 1,
+        "macro_mean": 93.42756394291611
+      },
+      "baseline_crop_only_mean_pct": {
+        "video_count": 1,
+        "macro_mean": 94.1455825893336
+      },
+      "candidate_matched_reference_occupancy_pct": {
+        "video_count": 1,
+        "macro_mean": 82.19561019394055
+      },
+      "baseline_matched_reference_occupancy_pct": {
+        "video_count": 1,
+        "macro_mean": 82.2877113914966
+      },
+      "crop_fraction_macro": 0.0909090909090909,
+      "renderable_fraction_macro": 0.0909090909090909,
+      "mean_within_scene_switches": 1.3333333333333333
+    },
+    {
+      "reference_type": "shared_tracker_proxy",
+      "detector": "YOLO + ByteTrack",
+      "variant": "flex_mixed",
+      "videos": 3,
+      "common_reference_frames": 713,
+      "mean_difference_pp": {
+        "video_count": 3,
+        "macro_mean": 7.968002739377844
+      },
+      "candidate_visibility_pct": {
+        "video_count": 3,
+        "macro_mean": 83.30594701272531
+      },
+      "baseline_visibility_pct": {
+        "video_count": 3,
+        "macro_mean": 75.33794427334746
+      },
+      "candidate_motion_px": {
+        "video_count": 3,
+        "macro_mean": 2.0646883572755965
+      },
+      "baseline_motion_px": {
+        "video_count": 3,
+        "macro_mean": 4.382563321632597
+      },
+      "candidate_crop_only_mean_pct": {
+        "video_count": 3,
+        "macro_mean": 78.89983373849232
+      },
+      "baseline_crop_only_mean_pct": {
+        "video_count": 3,
+        "macro_mean": 78.6771855863457
+      },
+      "candidate_matched_reference_occupancy_pct": {
+        "video_count": 3,
+        "macro_mean": 67.88362658028909
+      },
+      "baseline_matched_reference_occupancy_pct": {
+        "video_count": 3,
+        "macro_mean": 80.22648614482017
+      },
+      "crop_fraction_macro": 0.6914051798478892,
+      "renderable_fraction_macro": 1.0,
+      "mean_within_scene_switches": 1.6666666666666667
+    },
+    {
+      "reference_type": "shared_tracker_proxy",
+      "detector": "YOLO + ByteTrack",
+      "variant": "flex_no_fallback",
+      "videos": 3,
+      "common_reference_frames": 534,
+      "mean_difference_pp": {
+        "video_count": 3,
+        "macro_mean": 0.22264815214661313
+      },
+      "candidate_visibility_pct": {
+        "video_count": 3,
+        "macro_mean": 78.89983373849232
+      },
+      "baseline_visibility_pct": {
+        "video_count": 3,
+        "macro_mean": 78.6771855863457
+      },
+      "candidate_motion_px": {
+        "video_count": 3,
+        "macro_mean": 2.0646883572755965
+      },
+      "baseline_motion_px": {
+        "video_count": 3,
+        "macro_mean": 4.382563321632597
+      },
+      "candidate_crop_only_mean_pct": {
+        "video_count": 3,
+        "macro_mean": 78.89983373849232
+      },
+      "baseline_crop_only_mean_pct": {
+        "video_count": 3,
+        "macro_mean": 78.6771855863457
+      },
+      "candidate_matched_reference_occupancy_pct": {
+        "video_count": 3,
+        "macro_mean": 81.12831146680969
+      },
+      "baseline_matched_reference_occupancy_pct": {
+        "video_count": 3,
+        "macro_mean": 80.44195987211555
+      },
+      "crop_fraction_macro": 0.6914051798478892,
+      "renderable_fraction_macro": 0.6914051798478892,
+      "mean_within_scene_switches": 1.6666666666666667
+    },
+    {
+      "reference_type": "shared_tracker_proxy",
+      "detector": "YOLO + ByteTrack",
+      "variant": "flex_no_smoothing",
+      "videos": 3,
+      "common_reference_frames": 713,
+      "mean_difference_pp": {
+        "video_count": 3,
+        "macro_mean": 8.62519740334023
+      },
+      "candidate_visibility_pct": {
+        "video_count": 3,
+        "macro_mean": 83.9631416766877
+      },
+      "baseline_visibility_pct": {
+        "video_count": 3,
+        "macro_mean": 75.33794427334746
+      },
+      "candidate_motion_px": {
+        "video_count": 3,
+        "macro_mean": 3.96453656725957
+      },
+      "baseline_motion_px": {
+        "video_count": 3,
+        "macro_mean": 4.382563321632597
+      },
+      "candidate_crop_only_mean_pct": {
+        "video_count": 3,
+        "macro_mean": 79.62468079433319
+      },
+      "baseline_crop_only_mean_pct": {
+        "video_count": 3,
+        "macro_mean": 78.6771855863457
+      },
+      "candidate_matched_reference_occupancy_pct": {
+        "video_count": 3,
+        "macro_mean": 68.47475157753391
+      },
+      "baseline_matched_reference_occupancy_pct": {
+        "video_count": 3,
+        "macro_mean": 80.22648614482017
+      },
+      "crop_fraction_macro": 0.6914051798478892,
+      "renderable_fraction_macro": 1.0,
+      "mean_within_scene_switches": 1.6666666666666667
+    },
+    {
+      "reference_type": "shared_tracker_proxy",
+      "detector": "YOLO + ByteTrack",
+      "variant": "flex_scene_hold",
+      "videos": 3,
+      "common_reference_frames": 713,
+      "mean_difference_pp": {
+        "video_count": 3,
+        "macro_mean": 24.662055726652532
+      },
+      "candidate_visibility_pct": {
+        "video_count": 3,
+        "macro_mean": 100.0
+      },
+      "baseline_visibility_pct": {
+        "video_count": 3,
+        "macro_mean": 75.33794427334746
+      },
+      "candidate_motion_px": {
+        "video_count": 0,
+        "macro_mean": null
+      },
+      "baseline_motion_px": {
+        "video_count": 0,
+        "macro_mean": null
+      },
+      "candidate_crop_only_mean_pct": {
+        "video_count": 0,
+        "macro_mean": null
+      },
+      "baseline_crop_only_mean_pct": {
+        "video_count": 0,
+        "macro_mean": null
+      },
+      "candidate_matched_reference_occupancy_pct": {
+        "video_count": 3,
+        "macro_mean": 12.522061821703698
+      },
+      "baseline_matched_reference_occupancy_pct": {
+        "video_count": 3,
+        "macro_mean": 80.22648614482017
+      },
+      "crop_fraction_macro": 0.0,
+      "renderable_fraction_macro": 1.0,
+      "mean_within_scene_switches": 0
+    },
+    {
+      "reference_type": "shared_tracker_proxy",
+      "detector": "YOLO + ByteTrack",
+      "variant": "strict_mixed",
+      "videos": 3,
+      "common_reference_frames": 42,
+      "mean_difference_pp": {
+        "video_count": 1,
+        "macro_mean": 2.2642126641476317
+      },
+      "candidate_visibility_pct": {
+        "video_count": 1,
+        "macro_mean": 100.0
+      },
+      "baseline_visibility_pct": {
+        "video_count": 1,
+        "macro_mean": 97.73578733585236
+      },
+      "candidate_motion_px": {
+        "video_count": 1,
+        "macro_mean": 11.6
+      },
+      "baseline_motion_px": {
+        "video_count": 1,
+        "macro_mean": 8.45
+      },
+      "candidate_crop_only_mean_pct": {
+        "video_count": 1,
+        "macro_mean": 100.0
+      },
+      "baseline_crop_only_mean_pct": {
+        "video_count": 1,
+        "macro_mean": 97.73578733585236
+      },
+      "candidate_matched_reference_occupancy_pct": {
+        "video_count": 1,
+        "macro_mean": 80.4532102631438
+      },
+      "baseline_matched_reference_occupancy_pct": {
+        "video_count": 1,
+        "macro_mean": 78.06253478209304
+      },
+      "crop_fraction_macro": 0.03856749311294766,
+      "renderable_fraction_macro": 0.03856749311294766,
+      "mean_within_scene_switches": 1.3333333333333333
+    }
+  ],
+  "historical_363_frame_integration": {
+    "stage": "diagnostic_completed",
+    "layout_counts": {
+      "fit_with_blur": 159,
+      "single_subject": 204
+    },
+    "config": {
+      "method": "adaptive",
+      "threshold": 0.65,
+      "alpha": 0.1,
+      "min_run": 15,
+      "allow_partial": true,
+      "allow_fallback": true,
+      "layout_policy": "mixed"
+    },
+    "frames_verified": 363,
+    "audio_preserved": true,
+    "visual_quality_verified": false
+  },
+  "publication_note": "Anonymized aggregate extract from archived developer reports. Source clips and individual track histories are not included. No independent annotation or visual quality certification."
+}

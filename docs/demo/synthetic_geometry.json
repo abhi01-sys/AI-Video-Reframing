@@ -1,0 +1,3911 @@
+{
+  "tracking_cache": {
+    "schema": "reframe-tracks-v1",
+    "source_sha256": "1f5f556913167663e918ddabc3e70543fa973741bab1662b98206976b573fcff",
+    "width": 1024,
+    "height": 576,
+    "fps": "24",
+    "total_frames": 144,
+    "detector": {
+      "name": "synthetic_geometry_fixture",
+      "model_inference": false
+    },
+    "frames": [
+      {
+        "frame_id": 0,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              86,
+              188,
+              245,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              740,
+              112,
+              941,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 1,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              86,
+              188,
+              245,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              740,
+              112,
+              941,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 2,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              87,
+              188,
+              246,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              740,
+              112,
+              941,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 3,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              87,
+              188,
+              246,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              740,
+              112,
+              941,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 4,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              88,
+              188,
+              247,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              739,
+              112,
+              940,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 5,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              89,
+              188,
+              248,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              739,
+              112,
+              940,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 6,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              91,
+              188,
+              250,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              738,
+              112,
+              939,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 7,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              92,
+              188,
+              251,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              738,
+              112,
+              939,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 8,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              94,
+              188,
+              253,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              737,
+              112,
+              938,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 9,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              97,
+              188,
+              256,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              736,
+              112,
+              937,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 10,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              99,
+              188,
+              258,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              736,
+              112,
+              937,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 11,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              102,
+              188,
+              261,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              735,
+              112,
+              936,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 12,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              105,
+              188,
+              264,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              734,
+              112,
+              935,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 13,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              108,
+              188,
+              267,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              733,
+              112,
+              934,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 14,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              111,
+              188,
+              270,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              732,
+              112,
+              933,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 15,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              115,
+              188,
+              274,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              730,
+              112,
+              931,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 16,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              118,
+              188,
+              277,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              729,
+              112,
+              930,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 17,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              122,
+              188,
+              281,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              728,
+              112,
+              929,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 18,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              127,
+              188,
+              286,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              726,
+              112,
+              927,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 19,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              131,
+              188,
+              290,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              725,
+              112,
+              926,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 20,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              136,
+              188,
+              295,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              723,
+              112,
+              924,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 21,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              140,
+              188,
+              299,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              722,
+              112,
+              923,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 22,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              145,
+              188,
+              304,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              720,
+              112,
+              921,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 23,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              150,
+              188,
+              309,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              719,
+              112,
+              920,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 24,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              155,
+              188,
+              314,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              717,
+              112,
+              918,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 25,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              161,
+              188,
+              320,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              715,
+              112,
+              916,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 26,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              166,
+              188,
+              325,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              713,
+              112,
+              914,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 27,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              171,
+              188,
+              330,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              712,
+              112,
+              913,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 28,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              177,
+              188,
+              336,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              710,
+              112,
+              911,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 29,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              183,
+              188,
+              342,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              708,
+              112,
+              909,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 30,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              188,
+              188,
+              347,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              706,
+              112,
+              907,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 31,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              194,
+              188,
+              353,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              704,
+              112,
+              905,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 32,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              200,
+              188,
+              359,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              702,
+              112,
+              903,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 33,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              206,
+              188,
+              365,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              700,
+              112,
+              901,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 34,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              212,
+              188,
+              371,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              698,
+              112,
+              899,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 35,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              218,
+              188,
+              377,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              696,
+              112,
+              897,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 36,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              694,
+              112,
+              895,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 37,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              692,
+              112,
+              893,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 38,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              690,
+              112,
+              891,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 39,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              688,
+              112,
+              889,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 40,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              686,
+              112,
+              887,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 41,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              684,
+              112,
+              885,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 42,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              682,
+              112,
+              883,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 43,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              680,
+              112,
+              881,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 44,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              271,
+              188,
+              430,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              678,
+              112,
+              879,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 45,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              276,
+              188,
+              435,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              677,
+              112,
+              878,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 46,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              281,
+              188,
+              440,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              675,
+              112,
+              876,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 47,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              287,
+              188,
+              446,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              673,
+              112,
+              874,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 48,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              292,
+              188,
+              451,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              671,
+              112,
+              872,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 49,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              297,
+              188,
+              456,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              670,
+              112,
+              871,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 50,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              302,
+              188,
+              461,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              668,
+              112,
+              869,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 51,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              306,
+              188,
+              465,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              667,
+              112,
+              868,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 52,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              311,
+              188,
+              470,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              665,
+              112,
+              866,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 53,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              315,
+              188,
+              474,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              664,
+              112,
+              865,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 54,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              320,
+              188,
+              479,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              662,
+              112,
+              863,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 55,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              324,
+              188,
+              483,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              661,
+              112,
+              862,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 56,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              327,
+              188,
+              486,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              660,
+              112,
+              861,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 57,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              331,
+              188,
+              490,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              658,
+              112,
+              859,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 58,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              334,
+              188,
+              493,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              657,
+              112,
+              858,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 59,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              337,
+              188,
+              496,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              656,
+              112,
+              857,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 60,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              340,
+              188,
+              499,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              655,
+              112,
+              856,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 61,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              343,
+              188,
+              502,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              654,
+              112,
+              855,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 62,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              345,
+              188,
+              504,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              654,
+              112,
+              855,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 63,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              348,
+              188,
+              507,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              653,
+              112,
+              854,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 64,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              350,
+              188,
+              509,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              652,
+              112,
+              853,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 65,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              351,
+              188,
+              510,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              652,
+              112,
+              853,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 66,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              353,
+              188,
+              512,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              651,
+              112,
+              852,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 67,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              354,
+              188,
+              513,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              651,
+              112,
+              852,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 68,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              355,
+              188,
+              514,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              650,
+              112,
+              851,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 69,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              355,
+              188,
+              514,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              650,
+              112,
+              851,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 70,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              356,
+              188,
+              515,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              650,
+              112,
+              851,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 71,
+        "scene_id": 1,
+        "detections": [
+          {
+            "track_id": 10,
+            "bbox": [
+              356,
+              188,
+              515,
+              511
+            ],
+            "confidence": 0.9
+          },
+          {
+            "track_id": 42,
+            "bbox": [
+              650,
+              112,
+              851,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 72,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              90,
+              112,
+              291,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 73,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              90,
+              112,
+              291,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 74,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              90,
+              112,
+              291,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 75,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              90,
+              112,
+              291,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 76,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              91,
+              112,
+              292,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 77,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              91,
+              112,
+              292,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 78,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              92,
+              112,
+              293,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 79,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              92,
+              112,
+              293,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 80,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              93,
+              112,
+              294,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 81,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              94,
+              112,
+              295,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 82,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              94,
+              112,
+              295,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 83,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              95,
+              112,
+              296,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 84,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              96,
+              112,
+              297,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 85,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              97,
+              112,
+              298,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 86,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              98,
+              112,
+              299,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 87,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              100,
+              112,
+              301,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 88,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              101,
+              112,
+              302,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 89,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              102,
+              112,
+              303,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 90,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              104,
+              112,
+              305,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 91,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              105,
+              112,
+              306,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 92,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              107,
+              112,
+              308,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 93,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              108,
+              112,
+              309,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 94,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              110,
+              112,
+              311,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 95,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              111,
+              112,
+              312,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 96,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              113,
+              112,
+              314,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 97,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              115,
+              112,
+              316,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 98,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              117,
+              112,
+              318,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 99,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              118,
+              112,
+              319,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 100,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              120,
+              112,
+              321,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 101,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              122,
+              112,
+              323,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 102,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              124,
+              112,
+              325,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 103,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              126,
+              112,
+              327,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 104,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              128,
+              112,
+              329,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 105,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              130,
+              112,
+              331,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 106,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              132,
+              112,
+              333,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 107,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              134,
+              112,
+              335,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 108,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              136,
+              112,
+              337,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 109,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              138,
+              112,
+              339,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 110,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              140,
+              112,
+              341,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 111,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              142,
+              112,
+              343,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 112,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              144,
+              112,
+              345,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 113,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              146,
+              112,
+              347,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 114,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              148,
+              112,
+              349,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 115,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              150,
+              112,
+              351,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 116,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              152,
+              112,
+              353,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 117,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              153,
+              112,
+              354,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 118,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              155,
+              112,
+              356,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 119,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              157,
+              112,
+              358,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 120,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              159,
+              112,
+              360,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 121,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              160,
+              112,
+              361,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 122,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              162,
+              112,
+              363,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 123,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              163,
+              112,
+              364,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 124,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              165,
+              112,
+              366,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 125,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              166,
+              112,
+              367,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 126,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              168,
+              112,
+              369,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 127,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              169,
+              112,
+              370,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 128,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              170,
+              112,
+              371,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 129,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              172,
+              112,
+              373,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 130,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              173,
+              112,
+              374,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 131,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              174,
+              112,
+              375,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 132,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              175,
+              112,
+              376,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 133,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              176,
+              112,
+              377,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 134,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              176,
+              112,
+              377,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 135,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              177,
+              112,
+              378,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 136,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              178,
+              112,
+              379,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 137,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              178,
+              112,
+              379,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 138,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              179,
+              112,
+              380,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 139,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              179,
+              112,
+              380,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 140,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              180,
+              112,
+              381,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 141,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              180,
+              112,
+              381,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 142,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              180,
+              112,
+              381,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      },
+      {
+        "frame_id": 143,
+        "scene_id": 2,
+        "detections": [
+          {
+            "track_id": 42,
+            "bbox": [
+              180,
+              112,
+              381,
+              519
+            ],
+            "confidence": 0.95
+          }
+        ]
+      }
+    ]
+  },
+  "reference_boxes": [
+    [
+      86,
+      188,
+      245,
+      511
+    ],
+    [
+      86,
+      188,
+      245,
+      511
+    ],
+    [
+      87,
+      188,
+      246,
+      511
+    ],
+    [
+      87,
+      188,
+      246,
+      511
+    ],
+    [
+      88,
+      188,
+      247,
+      511
+    ],
+    [
+      89,
+      188,
+      248,
+      511
+    ],
+    [
+      91,
+      188,
+      250,
+      511
+    ],
+    [
+      92,
+      188,
+      251,
+      511
+    ],
+    [
+      94,
+      188,
+      253,
+      511
+    ],
+    [
+      97,
+      188,
+      256,
+      511
+    ],
+    [
+      99,
+      188,
+      258,
+      511
+    ],
+    [
+      102,
+      188,
+      261,
+      511
+    ],
+    [
+      105,
+      188,
+      264,
+      511
+    ],
+    [
+      108,
+      188,
+      267,
+      511
+    ],
+    [
+      111,
+      188,
+      270,
+      511
+    ],
+    [
+      115,
+      188,
+      274,
+      511
+    ],
+    [
+      118,
+      188,
+      277,
+      511
+    ],
+    [
+      122,
+      188,
+      281,
+      511
+    ],
+    [
+      127,
+      188,
+      286,
+      511
+    ],
+    [
+      131,
+      188,
+      290,
+      511
+    ],
+    [
+      136,
+      188,
+      295,
+      511
+    ],
+    [
+      140,
+      188,
+      299,
+      511
+    ],
+    [
+      145,
+      188,
+      304,
+      511
+    ],
+    [
+      150,
+      188,
+      309,
+      511
+    ],
+    [
+      155,
+      188,
+      314,
+      511
+    ],
+    [
+      161,
+      188,
+      320,
+      511
+    ],
+    [
+      166,
+      188,
+      325,
+      511
+    ],
+    [
+      171,
+      188,
+      330,
+      511
+    ],
+    [
+      177,
+      188,
+      336,
+      511
+    ],
+    [
+      183,
+      188,
+      342,
+      511
+    ],
+    [
+      188,
+      188,
+      347,
+      511
+    ],
+    [
+      194,
+      188,
+      353,
+      511
+    ],
+    [
+      200,
+      188,
+      359,
+      511
+    ],
+    [
+      206,
+      188,
+      365,
+      511
+    ],
+    [
+      212,
+      188,
+      371,
+      511
+    ],
+    [
+      218,
+      188,
+      377,
+      511
+    ],
+    [
+      224,
+      188,
+      383,
+      511
+    ],
+    [
+      230,
+      188,
+      389,
+      511
+    ],
+    [
+      236,
+      188,
+      395,
+      511
+    ],
+    [
+      242,
+      188,
+      401,
+      511
+    ],
+    [
+      248,
+      188,
+      407,
+      511
+    ],
+    [
+      254,
+      188,
+      413,
+      511
+    ],
+    [
+      259,
+      188,
+      418,
+      511
+    ],
+    [
+      265,
+      188,
+      424,
+      511
+    ],
+    [
+      271,
+      188,
+      430,
+      511
+    ],
+    [
+      276,
+      188,
+      435,
+      511
+    ],
+    [
+      281,
+      188,
+      440,
+      511
+    ],
+    [
+      287,
+      188,
+      446,
+      511
+    ],
+    [
+      292,
+      188,
+      451,
+      511
+    ],
+    [
+      297,
+      188,
+      456,
+      511
+    ],
+    [
+      302,
+      188,
+      461,
+      511
+    ],
+    [
+      306,
+      188,
+      465,
+      511
+    ],
+    [
+      311,
+      188,
+      470,
+      511
+    ],
+    [
+      315,
+      188,
+      474,
+      511
+    ],
+    [
+      320,
+      188,
+      479,
+      511
+    ],
+    [
+      324,
+      188,
+      483,
+      511
+    ],
+    [
+      327,
+      188,
+      486,
+      511
+    ],
+    [
+      331,
+      188,
+      490,
+      511
+    ],
+    [
+      334,
+      188,
+      493,
+      511
+    ],
+    [
+      337,
+      188,
+      496,
+      511
+    ],
+    [
+      340,
+      188,
+      499,
+      511
+    ],
+    [
+      343,
+      188,
+      502,
+      511
+    ],
+    [
+      345,
+      188,
+      504,
+      511
+    ],
+    [
+      348,
+      188,
+      507,
+      511
+    ],
+    [
+      350,
+      188,
+      509,
+      511
+    ],
+    [
+      351,
+      188,
+      510,
+      511
+    ],
+    [
+      353,
+      188,
+      512,
+      511
+    ],
+    [
+      354,
+      188,
+      513,
+      511
+    ],
+    [
+      355,
+      188,
+      514,
+      511
+    ],
+    [
+      355,
+      188,
+      514,
+      511
+    ],
+    [
+      356,
+      188,
+      515,
+      511
+    ],
+    [
+      356,
+      188,
+      515,
+      511
+    ],
+    [
+      776,
+      188,
+      935,
+      511
+    ],
+    [
+      776,
+      188,
+      935,
+      511
+    ],
+    [
+      775,
+      188,
+      934,
+      511
+    ],
+    [
+      775,
+      188,
+      934,
+      511
+    ],
+    [
+      774,
+      188,
+      933,
+      511
+    ],
+    [
+      773,
+      188,
+      932,
+      511
+    ],
+    [
+      771,
+      188,
+      930,
+      511
+    ],
+    [
+      770,
+      188,
+      929,
+      511
+    ],
+    [
+      768,
+      188,
+      927,
+      511
+    ],
+    [
+      766,
+      188,
+      925,
+      511
+    ],
+    [
+      763,
+      188,
+      922,
+      511
+    ],
+    [
+      761,
+      188,
+      920,
+      511
+    ],
+    [
+      758,
+      188,
+      917,
+      511
+    ],
+    [
+      755,
+      188,
+      914,
+      511
+    ],
+    [
+      752,
+      188,
+      911,
+      511
+    ],
+    [
+      748,
+      188,
+      907,
+      511
+    ],
+    [
+      745,
+      188,
+      904,
+      511
+    ],
+    [
+      741,
+      188,
+      900,
+      511
+    ],
+    [
+      737,
+      188,
+      896,
+      511
+    ],
+    [
+      733,
+      188,
+      892,
+      511
+    ],
+    [
+      728,
+      188,
+      887,
+      511
+    ],
+    [
+      724,
+      188,
+      883,
+      511
+    ],
+    [
+      719,
+      188,
+      878,
+      511
+    ],
+    [
+      714,
+      188,
+      873,
+      511
+    ],
+    [
+      709,
+      188,
+      868,
+      511
+    ],
+    [
+      704,
+      188,
+      863,
+      511
+    ],
+    [
+      699,
+      188,
+      858,
+      511
+    ],
+    [
+      694,
+      188,
+      853,
+      511
+    ],
+    [
+      688,
+      188,
+      847,
+      511
+    ],
+    [
+      683,
+      188,
+      842,
+      511
+    ],
+    [
+      677,
+      188,
+      836,
+      511
+    ],
+    [
+      672,
+      188,
+      831,
+      511
+    ],
+    [
+      666,
+      188,
+      825,
+      511
+    ],
+    [
+      660,
+      188,
+      819,
+      511
+    ],
+    [
+      655,
+      188,
+      814,
+      511
+    ],
+    [
+      649,
+      188,
+      808,
+      511
+    ],
+    [
+      643,
+      188,
+      802,
+      511
+    ],
+    [
+      637,
+      188,
+      796,
+      511
+    ],
+    [
+      632,
+      188,
+      791,
+      511
+    ],
+    [
+      626,
+      188,
+      785,
+      511
+    ],
+    [
+      620,
+      188,
+      779,
+      511
+    ],
+    [
+      615,
+      188,
+      774,
+      511
+    ],
+    [
+      609,
+      188,
+      768,
+      511
+    ],
+    [
+      604,
+      188,
+      763,
+      511
+    ],
+    [
+      598,
+      188,
+      757,
+      511
+    ],
+    [
+      593,
+      188,
+      752,
+      511
+    ],
+    [
+      588,
+      188,
+      747,
+      511
+    ],
+    [
+      583,
+      188,
+      742,
+      511
+    ],
+    [
+      578,
+      188,
+      737,
+      511
+    ],
+    [
+      573,
+      188,
+      732,
+      511
+    ],
+    [
+      568,
+      188,
+      727,
+      511
+    ],
+    [
+      564,
+      188,
+      723,
+      511
+    ],
+    [
+      559,
+      188,
+      718,
+      511
+    ],
+    [
+      555,
+      188,
+      714,
+      511
+    ],
+    [
+      551,
+      188,
+      710,
+      511
+    ],
+    [
+      547,
+      188,
+      706,
+      511
+    ],
+    [
+      544,
+      188,
+      703,
+      511
+    ],
+    [
+      540,
+      188,
+      699,
+      511
+    ],
+    [
+      537,
+      188,
+      696,
+      511
+    ],
+    [
+      534,
+      188,
+      693,
+      511
+    ],
+    [
+      531,
+      188,
+      690,
+      511
+    ],
+    [
+      529,
+      188,
+      688,
+      511
+    ],
+    [
+      526,
+      188,
+      685,
+      511
+    ],
+    [
+      524,
+      188,
+      683,
+      511
+    ],
+    [
+      522,
+      188,
+      681,
+      511
+    ],
+    [
+      521,
+      188,
+      680,
+      511
+    ],
+    [
+      519,
+      188,
+      678,
+      511
+    ],
+    [
+      518,
+      188,
+      677,
+      511
+    ],
+    [
+      517,
+      188,
+      676,
+      511
+    ],
+    [
+      517,
+      188,
+      676,
+      511
+    ],
+    [
+      516,
+      188,
+      675,
+      511
+    ],
+    [
+      516,
+      188,
+      675,
+      511
+    ]
+  ],
+  "anchors": [
+    {
+      "scene_id": 1,
+      "frame_id": 0,
+      "kind": "track",
+      "track_id": 10
+    },
+    {
+      "scene_id": 2,
+      "frame_id": 72,
+      "kind": "manual",
+      "bbox": [
+        776,
+        188,
+        935,
+        511
+      ]
+    },
+    {
+      "scene_id": 2,
+      "frame_id": 84,
+      "kind": "manual",
+      "bbox": [
+        758,
+        188,
+        917,
+        511
+      ]
+    },
+    {
+      "scene_id": 2,
+      "frame_id": 96,
+      "kind": "manual",
+      "bbox": [
+        709,
+        188,
+        868,
+        511
+      ]
+    },
+    {
+      "scene_id": 2,
+      "frame_id": 108,
+      "kind": "manual",
+      "bbox": [
+        643,
+        188,
+        802,
+        511
+      ]
+    },
+    {
+      "scene_id": 2,
+      "frame_id": 120,
+      "kind": "manual",
+      "bbox": [
+        578,
+        188,
+        737,
+        511
+      ]
+    },
+    {
+      "scene_id": 2,
+      "frame_id": 132,
+      "kind": "manual",
+      "bbox": [
+        531,
+        188,
+        690,
+        511
+      ]
+    },
+    {
+      "scene_id": 2,
+      "frame_id": 143,
+      "kind": "manual",
+      "bbox": [
+        516,
+        188,
+        675,
+        511
+      ]
+    }
+  ]
+}
