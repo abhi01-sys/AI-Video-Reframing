@@ -1,0 +1,19 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_abstain_scores (__main__.SemanticTests.test_abstain_scores) ... ok
+test_actual_color_selection_and_job (__main__.SemanticTests.test_actual_color_selection_and_job) ... /workspace/scratch/df7e2d1cc0b9/phase128_build/reframing_web_app/backend/semantic_selection.py:82: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  return sum(matches(*pixel) for pixel in torso.getdata())/(48*48)
+/workspace/scratch/df7e2d1cc0b9/phase128_build/reframing_web_app/backend/semantic_selection.py:82: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  return sum(matches(*pixel) for pixel in torso.getdata())/(48*48)
+/workspace/scratch/df7e2d1cc0b9/phase128_build/reframing_web_app/backend/semantic_selection.py:82: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  return sum(matches(*pixel) for pixel in torso.getdata())/(48*48)
+/workspace/scratch/df7e2d1cc0b9/phase128_build/reframing_web_app/backend/semantic_selection.py:82: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  return sum(matches(*pixel) for pixel in torso.getdata())/(48*48)
+ok
+test_intent_target_and_conflict (__main__.SemanticTests.test_intent_target_and_conflict) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 2.883s
+
+OK
+{'phase': '128', 'stage': 'diagnostic_completed', 'source_sha256': 'c928f8187dee3ebd0bffff5c0e6b7b61f3c7d7afa2aafa6270103c47319a3957', 'tracking_cache_sha256': '8d7ac4aecf2a16e1110dfd8cd62f2d4d58a4ba93ac809176aef5b1d7898bd911', 'tracking_cache_reused': True, 'selection_override_sha256': None, 'layout_counts': {'single_subject': 18}, 'config': {'method': 'adaptive', 'output_size': [1080, 1080], 'threshold': 0.65, 'alpha': 0.1, 'min_run': 15, 'allow_partial': True, 'allow_fallback': True, 'layout_policy': 'mixed', 'composition': 'single', 'effect': 'none'}, 'semantic_agent_executed': False, 'semantic_selection': {'target': 'red_shirt', 'method': 'torso_hsv_heuristic', 'scenes': [{'scene_id': 1, 'selected_track_id': 1, 'candidates': [{'track_id': 1, 'sample_frames': [0, 8, 17], 'score': 1.0, 'sample_scores': [1.0, 1.0, 1.0]}, {'track_id': 2, 'sample_frames': [0, 8, 17], 'score': 0.0, 'sample_scores': [0.0, 0.0, 0.0]}], 'minimum_score': 0.35, 'required_margin': 0.15, 'observed_margin': 1.0}], 'sampled_frames': 3, 'scored_crops': 6, 'identity_verified': False, 'scores_are_calibrated_probabilities': False}, 'production_execution_authorized': False, 'visual_quality_verified': False, 'elapsed_seconds': 1.8266007669999453}

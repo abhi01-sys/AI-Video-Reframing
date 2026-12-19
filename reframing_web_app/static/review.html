@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reframe Studio · Scene review</title>
+<link rel="stylesheet" href="/static/styles.css"><link rel="stylesheet" href="/static/review.css">
+</head>
+<body>
+<header><div class="brand"><span class="mark" aria-hidden="true">↗</span><div><strong>Reframe Studio</strong><small>Scene reference workspace</small></div></div><a class="ghost link" href="/">Prompt workspace</a></header>
+<main>
+<section class="intro"><div><h1>Follow one subject across scenes</h1><p>Confirm the person in each shot. Produce a moving crop without blurred-background fit.</p></div></section>
+<section id="upload-panel" class="panel">
+  <form id="upload-form">
+    <div class="upload-layout">
+      <label class="field upload-field" for="review-video">Source video <input type="file" id="review-video" accept="video/mp4,.mp4" required><small>MP4 · up to 80 MB and 60 seconds</small></label>
+      <label class="field">Output format<select id="review-format"><option value="1080x1920">9:16 · Reels</option><option value="1080x1080">1:1 · Square</option><option value="1080x1350">4:5 · Feed</option><option value="1920x1080">16:9 · Landscape</option></select></label>
+      <label class="field">Subject coverage<select id="review-coverage"><option value="0.65">Flexible · aim for 65%</option><option value="0.85">Balanced · aim for 85%</option></select></label>
+      <label class="field">Camera responsiveness<select id="review-alpha"><option value="0.35">Responsive · 0.35</option><option value="0.1">Smooth · 0.10</option><option value="0.65">Fast · 0.65</option></select></label>
+      <label class="toggle"><input type="checkbox" id="review-normalize"><span>30 FPS working copy<small>Only needed for unsupported variable frame rates.</small></span></label>
+      <button class="primary" id="analyze" type="submit">Analyze video</button>
+    </div>
+  </form>
+</section>
+<div id="review-status" class="status" role="status" aria-live="polite" hidden></div>
+<p id="review-error" class="error" role="alert" hidden></p>
+<section id="review-workspace" class="scene-workspace" hidden>
+  <aside class="panel scene-list-panel">
+    <div class="panelhead"><h2>Scenes</h2><span id="scene-progress" class="subtle"></span></div>
+    <div id="scenes" class="scene-list"></div>
+  </aside>
+  <article class="panel frame-panel">
+    <div class="panelhead"><div><h2 id="scene-heading">Scene</h2><small id="frame-label"></small></div><span id="frame-evidence" class="subtle"></span></div>
+    <div class="frame-stage"><canvas id="frame-canvas" aria-label="Current source frame with candidate boxes. Use the candidate buttons or draw a manual box."></canvas><p id="frame-empty">Loading frame…</p></div>
+    <div class="frame-navigation">
+      <button id="previous-frame" type="button" class="ghost" aria-label="Previous frame">−1</button>
+      <input type="range" id="frame-range" min="0" max="1" value="0" aria-label="Frame number in selected scene">
+      <button id="next-frame" type="button" class="ghost" aria-label="Next frame">+1</button>
+      <button id="load-frame" type="button" class="ghost">Load frame</button>
+    </div>
+    <div id="frame-controls">
+      <div id="candidate-buttons" class="candidates"></div>
+      <div class="actions align-left"><button id="manual-box" class="ghost" type="button" aria-pressed="false">Draw manual box</button><button id="remove-current" class="ghost" type="button">Remove this reference</button></div>
+      <p class="subtle" id="frame-hint">Select a detected box or draw around the desired visible subject. The active track extends within this scene.</p>
+    </div>
+  </article>
+  <aside class="panel reference-panel">
+    <div class="panelhead"><h2>Confirmed references</h2><span id="anchor-count" class="subtle">0</span></div>
+    <div id="references" class="references"></div>
+    <p class="subtle" id="gap-hint"></p>
+    <button id="render-review" class="primary generate" type="button" disabled>Render subject crops</button>
+    <small class="footnote">No automatic identity matching across cuts. Confirm each scene; add references where the track breaks.</small>
+  </aside>
+</section>
+<section id="result-panel" class="panel result-panel" hidden>
+  <div class="panelhead"><h2>Reframed result</h2><span id="result-format" class="subtle"></span></div>
+  <div class="result-grid"><video controls playsinline id="review-result"></video><div>
+    <div id="review-metrics" class="review-metrics"></div>
+    <div class="actions align-left"><a id="review-download" class="primary link">Download MP4</a><a id="review-report" class="ghost link">Download report</a></div>
+    <small class="footnote">Check the visual result, particularly manual and estimated frames. Media verification is not identity verification.</small>
+  </div></div>
+</section>
+<div class="actions align-left"><button id="clear-review" class="ghost" type="button" hidden>Clear session and start again</button></div>
+<footer>Local CPU processing · Sources are deleted on completion, cancellation or review expiry.</footer>
+</main>
+<script src="/static/review.js" defer></script>
+</body>
+</html>

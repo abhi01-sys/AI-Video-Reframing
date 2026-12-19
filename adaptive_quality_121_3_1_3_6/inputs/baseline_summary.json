@@ -1,0 +1,16 @@
+{
+  "phase": "121.1.2",
+  "frames": 363,
+  "source_sha256": "fd7bf6952f6f953c6b2289775e15464d7336ca75659c6d467c0fce520960ad12",
+  "source_preserved": true,
+  "selected_detection_rate_pct": 84.02203856749311,
+  "mean_selected_bbox_visibility_pct": 83.50828960666522,
+  "visibility_sample_count": 305,
+  "target_id_transitions": 2,
+  "mean_crop_displacement_px": 9.262430939226519,
+  "mean_frame_processing_ms": 140.7915482094855,
+  "loop_seconds": 51.11464119999437,
+  "processing_fps": 7.101683421384165,
+  "end_to_end_seconds": 55.83555030002026,
+  "output_file": "output/benchmarks/baseline_instrumented\\baseline_final.mp4"
+}

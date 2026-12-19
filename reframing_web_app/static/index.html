@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reframe Studio · Video workbench</title>
+<link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<header><div class="brand"><span class="mark" aria-hidden="true">↗</span><div><strong>Reframe Studio</strong><small>Adaptive video reframing</small></div></div><div id="health" class="health" role="status">Checking backend…</div></header>
+<main>
+<section class="intro"><div><h1>Reframe a video</h1><p>Describe the edit or configure it manually. Keep the main subject in view.</p></div><div class="actions" style="margin-top:0"><a href="/review" class="primary link">Scene-by-scene subject review</a><span id="format-badge" class="format">9:16 · 1080 × 1920</span></div></section>
+<div class="workspace">
+<section class="editors" aria-label="Video workspace">
+  <article class="panel source">
+    <div class="panelhead"><h2>Source</h2><span id="source-meta" class="subtle">MP4 · up to 80 MB</span></div>
+    <label id="dropzone" for="file" class="dropzone"><span class="upload-icon" aria-hidden="true">↑</span><strong>Choose a video</strong><span>or drag and drop an MP4 here</span><input id="file" type="file" accept="video/mp4,.mp4" hidden></label>
+    <div id="source-preview" class="preview landscape" hidden><video id="source-video" controls playsinline aria-label="Source video"></video></div>
+    <div id="file-info" class="file-info" hidden><span id="filename"></span><button id="replace" class="ghost" type="button">Replace</button></div>
+  </article>
+  <article class="panel output">
+    <div class="panelhead"><h2>Reframed result</h2><span id="result-ratio" class="subtle">9:16</span></div>
+    <div id="output-frame" class="output-frame"><div id="output-empty" class="placeholder"><span id="format-outline" class="portrait-outline" aria-hidden="true"></span><span>Your reframed video appears here</span></div><video id="output-video" controls playsinline aria-label="Reframed video" hidden></video></div>
+    <div id="output-actions" class="actions" hidden><a id="download-video" class="primary link" href="#">Download MP4</a><a id="download-report" class="ghost link" href="#">Download report</a></div>
+  </article>
+</section>
+<aside class="panel settings">
+  <div class="panelhead"><h2>Reframing settings</h2></div>
+  <form id="settings">
+    <label class="field">Control mode
+      <select id="mode">
+        <option value="instruction" selected>Text instruction</option>
+        <option value="manual">Manual settings</option>
+      </select>
+    </label>
+    <div id="instruction-panel" class="instruction-panel">
+      <label class="field" for="instruction">Your reframing instruction</label>
+      <textarea id="instruction" maxlength="500" rows="5" placeholder="Track the main person in 9:16 with crop-first tracking and responsive camera movement and crop only." spellcheck="true"></textarea>
+      <div class="instruction-tools"><button id="sample" type="button" class="ghost">Use example</button><button id="interpret" type="button" class="primary" disabled>Interpret</button></div>
+      <small>Supported: format/dimensions, main person, shirt colour, phone/bench (local CLIP), coverage, camera smoothing, fit fallback, scene hold, source or 30 FPS and audio preservation.</small>
+      <p id="instruction-error" class="error" role="alert" hidden></p>
+      <div id="review" class="review" role="status" aria-live="polite" hidden>
+        <strong id="review-heading">Review your settings</strong>
+        <p id="review-summary"></p>
+        <small id="review-defaults"></small>
+      </div>
+    </div>
+    <div class="settings-divider"><h3 id="settings-label">Interpreted settings</h3><small id="settings-hint">Interpret a prompt to set these values.</small></div>
+    <label class="field">Composition
+      <select id="composition">
+        <option value="single">Single subject crop</option><option value="group">Two-person group crop</option>
+        <option value="split">Two-person split screen</option><option value="fit_blur">Full source · blurred fit</option><option value="fit_black">Full source · black bars</option>
+      </select>
+    </label>
+    <label class="field">Foreground background effect
+      <select id="effect"><option value="none">None</option><option value="box_blur">Box-mask blur (approximate)</option><option value="sam_blur">SAM mask blur · local weights</option></select>
+      <small>Foreground blur: crop-only single/group, no fallback. SAM: up to 90 frames on CPU.</small>
+    </label>
+    <label class="field">Subject target
+      <select id="target">
+        <option value="main">Automatic main person</option>
+        <option value="red_shirt">Red shirt</option><option value="orange_shirt">Orange shirt</option>
+        <option value="yellow_shirt">Yellow shirt</option><option value="green_shirt">Green shirt</option>
+        <option value="blue_shirt">Blue shirt</option><option value="white_shirt">White shirt</option><option value="black_shirt">Black shirt</option>
+        <option value="description">Custom appearance · local CLIP</option><option value="holding_phone">Holding a phone · local CLIP</option><option value="sitting_bench">Sitting on a bench · local CLIP</option>
+      </select>
+      <small id="target-note">Shirt colours use sampled torso pixels; custom appearance and phone/bench require local CLIP. Ambiguous scenes block output.</small>
+    </label>
+    <label id="description-field" class="field" hidden>Appearance description <input id="description" type="text" maxlength="160" placeholder="a man wearing a beige suit and dark coat"><small>Describe visible clothing and accessories; this is not identity recognition.</small></label>
+    <label class="field">Output format
+      <select id="format">
+        <option value="1080x1920">9:16 · Reels / Shorts</option>
+        <option value="1920x1080">16:9 · Landscape</option>
+        <option value="1080x1080">1:1 · Square</option>
+        <option value="1080x1350">4:5 · Feed</option>
+        <option value="custom">Custom dimensions</option>
+      </select>
+    </label>
+    <div id="custom-dimensions" hidden>
+      <div class="dimension-fields">
+        <label class="field">Width <input type="number" id="output-width" min="64" max="1920" step="2" value="1280" required></label>
+        <label class="field">Height <input type="number" id="output-height" min="64" max="1920" step="2" value="720" required></label>
+      </div>
+      <small>Even dimensions, 64–1920 px each, up to 2,073,600 pixels.</small>
+      <small id="format-error" class="format-error" role="alert" hidden></small>
+    </div>
+    <label class="field">Subject coverage
+      <select id="threshold"><option value=".65" selected>Flexible · 65%</option><option value=".85">Balanced · 85%</option><option value="1">Strict · 100%</option></select>
+      <small>Minimum retained area of the tracked subject box.</small>
+    </label>
+    <label class="field">Camera responsiveness <output id="alpha-value" for="alpha">0.10</output>
+      <input id="alpha" type="range" min=".05" max="1" step=".05" value=".1">
+      <span class="range-labels"><span>Smoother</span><span>More responsive</span></span>
+    </label>
+    <label class="field">Minimum crop interval
+      <input id="min-run" type="number" min="1" max="90" value="15" required>
+      <small>Consecutive source frames.</small>
+    </label>
+    <label class="toggle"><input id="fallback" type="checkbox"><span><strong>Allow blurred fit fallback</strong><small>Retain the full source when a crop is infeasible. Without this, unresolved frames may block output.</small></span></label>
+    <label class="field">Layout transitions
+      <select id="layout"><option value="mixed" selected>Mixed layout</option><option value="scene_hold">Hold one layout per scene</option><option value="crop_first">Crop-first tracking · no fit</option></select>
+      <small>Crop-first follows the subject with true crops, estimates short tracking gaps and blocks longer gaps. Flexible/balanced coverage may be reduced when the crop is too narrow.</small>
+    </label>
+    <label class="toggle"><input id="normalize" type="checkbox"><span><strong>Create a 30 FPS working copy</strong><small>Enable for unsupported variable-rate video. The original upload is unchanged; the derived copy may duplicate/drop frames.</small></span></label>
+    <p id="composition-error" class="error" role="alert" hidden></p>
+    <button id="generate" type="submit" class="primary generate" disabled>Generate reframed video</button>
+  </form>
+  <div id="status" class="status" role="status" aria-live="polite" hidden><i id="spinner"></i><div><strong id="stage"></strong><small id="elapsed"></small></div></div>
+  <p id="error" class="error" role="alert" hidden></p><button id="clear-failed" class="ghost" type="button" hidden>Clear failed job</button>
+  <small class="footnote">Runs on CPU. Videos up to 60 seconds; processing may take several minutes.</small>
+</aside>
+</div>
+<section id="metrics" class="panel metrics" hidden><div class="panelhead"><h2>Output details</h2><span id="verified" class="subtle"></span></div><div class="metric-grid"><div><small>Output frames</small><strong id="frames"></strong></div><div><small>Crop / split frames</small><strong id="crop"></strong></div><div><small>Full-source fit</small><strong id="fit"></strong></div><div><small>Audio</small><strong id="audio"></strong></div></div><p class="subtle" id="metric-note"></p><button id="clear" class="ghost" type="button">Clear result</button></section>
+<footer>Local diagnostic workbench · English instruction parser and geometric subject tracking. Scene-local visual evidence; no person identity recognition.</footer>
+</main>
+<script src="/static/app.js" defer></script>
+</body></html>

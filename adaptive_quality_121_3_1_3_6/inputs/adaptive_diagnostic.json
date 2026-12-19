@@ -1,0 +1,123 @@
+{
+  "phase": "121.3.1.3.5.5",
+  "diagnostic_execution_passed": true,
+  "diagnostic_rendering_verified": true,
+  "policy": "flexible",
+  "alpha": 0.1,
+  "threshold": 0.65,
+  "frames_written": 363,
+  "decision_counts": {
+    "fallback_candidate": 33,
+    "crop_candidate": 330
+  },
+  "dropped_frames": 0,
+  "segments": [
+    {
+      "scene_id": 1,
+      "layout": "fit_with_blur",
+      "start_frame": 0,
+      "end_frame_exclusive": 33,
+      "frames": 33
+    },
+    {
+      "scene_id": 1,
+      "layout": "single_subject",
+      "start_frame": 33,
+      "end_frame_exclusive": 98,
+      "frames": 65
+    },
+    {
+      "scene_id": 2,
+      "layout": "single_subject",
+      "start_frame": 98,
+      "end_frame_exclusive": 127,
+      "frames": 29
+    },
+    {
+      "scene_id": 3,
+      "layout": "single_subject",
+      "start_frame": 127,
+      "end_frame_exclusive": 191,
+      "frames": 64
+    },
+    {
+      "scene_id": 4,
+      "layout": "single_subject",
+      "start_frame": 191,
+      "end_frame_exclusive": 237,
+      "frames": 46
+    },
+    {
+      "scene_id": 5,
+      "layout": "single_subject",
+      "start_frame": 237,
+      "end_frame_exclusive": 274,
+      "frames": 37
+    },
+    {
+      "scene_id": 6,
+      "layout": "single_subject",
+      "start_frame": 274,
+      "end_frame_exclusive": 312,
+      "frames": 38
+    },
+    {
+      "scene_id": 7,
+      "layout": "single_subject",
+      "start_frame": 312,
+      "end_frame_exclusive": 363,
+      "frames": 51
+    }
+  ],
+  "render_seconds": 12.920609400316607,
+  "elapsed_seconds": 37.767086900013965,
+  "source_hash_matches_expected": true,
+  "source_identity_verified": false,
+  "output": "C:\\Users\\Abhishek\\OneDrive\\Documents\\AIVideoReframing\\output\\benchmarks\\adaptive_rendering\\adaptive_diagnostic.mp4",
+  "output_audio_verification": {
+    "phase": "121.3.1.3.5.6",
+    "output_video_verified": true,
+    "source_preserved": true,
+    "frames_verified": 363,
+    "fps": 30.0,
+    "width": 1080,
+    "height": 1920,
+    "duration_seconds": 12.1,
+    "video_codec": "h264",
+    "video_content_unchanged_by_mux": true,
+    "audio_status": "preserved",
+    "audio_present": true,
+    "audio_preserved": true,
+    "stream_timing_verified": true,
+    "audio_streams": [
+      {
+        "codec": "aac",
+        "packets": 567,
+        "payload_sha256_match": true,
+        "timing_match": true,
+        "sample_rate": "48000",
+        "channels": 2
+      }
+    ],
+    "video_stream": {
+      "codec": "h264",
+      "packets": 363,
+      "payload_sha256_match": true,
+      "timing_match": true,
+      "sample_rate": null,
+      "channels": null
+    },
+    "source_sha256": "fd7bf6952f6f953c6b2289775e15464d7336ca75659c6d467c0fce520960ad12",
+    "output_sha256": "5a95e91c962037169de0c3e118d5fcb5a13b61026d38e21789e4277ac61c28b7",
+    "production_execution_authorized": false,
+    "rendering_verified": false
+  },
+  "production_execution_authorized": false,
+  "rendering_verified": false,
+  "upstream_report_sha256": {
+    "integration": "0cf7a5fa129a2949dbbef4b8f6196140a0af852ff37c4d56fcb0bb978ebf5889",
+    "viewport": "e6879cb44720607c6a2767f9595b1d0b06b1911dfc3c7cd9e1d4a4a044235102",
+    "trajectory": "0f1952b0eb46eed8381e7247916e5d150dbb8290507994510eb10899c87b3284"
+  },
+  "upstream_source_provenance": "User-supplied linked artifacts; source hash is not embedded in upstream reports"
+}

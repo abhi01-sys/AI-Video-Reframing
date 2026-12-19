@@ -1,0 +1,116 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_dimensions (reframing_web_app.test_formats.FormatTests.test_dimensions) ... ok
+test_exact_crop_on_mixed_sources (reframing_web_app.test_formats.FormatTests.test_exact_crop_on_mixed_sources) ... ok
+test_render_crop_and_fit (reframing_web_app.test_formats.FormatTests.test_render_crop_and_fit) ... ok
+test_tampering_rejected (reframing_web_app.test_formats.FormatTests.test_tampering_rejected) ... ok
+test_unavailable_exact_crop (reframing_web_app.test_formats.FormatTests.test_unavailable_exact_crop) ... ok
+test_all_settings_and_permissions (reframing_web_app.test_instructions.InstructionTests.test_all_settings_and_permissions) ... ok
+test_conflicts (reframing_web_app.test_instructions.InstructionTests.test_conflicts) ... ok
+test_defaults_disclosed (reframing_web_app.test_instructions.InstructionTests.test_defaults_disclosed) ... ok
+test_format_variants (reframing_web_app.test_instructions.InstructionTests.test_format_variants) ... ok
+test_invalid_values (reframing_web_app.test_instructions.InstructionTests.test_invalid_values) ... ok
+test_original_project_instruction (reframing_web_app.test_instructions.InstructionTests.test_original_project_instruction) ... ok
+test_parse_endpoint_and_rejected_jobs (reframing_web_app.test_instructions.InstructionTests.test_parse_endpoint_and_rejected_jobs) ... ok
+test_submission_consistency_and_manual_compatibility (reframing_web_app.test_instructions.InstructionTests.test_submission_consistency_and_manual_compatibility) ... ok
+test_unsupported_and_negation_fail_closed (reframing_web_app.test_instructions.InstructionTests.test_unsupported_and_negation_fail_closed) ... ok
+test_full_synthetic_job (reframing_web_app.test_app.AppTests.test_full_synthetic_job) ... ok
+test_http_and_inputs (reframing_web_app.test_app.AppTests.test_http_and_inputs) ... ok
+test_abstain_scores (reframing_web_app.test_semantic.SemanticTests.test_abstain_scores) ... ok
+test_actual_color_selection_and_job (reframing_web_app.test_semantic.SemanticTests.test_actual_color_selection_and_job) ... ok
+test_intent_target_and_conflict (reframing_web_app.test_semantic.SemanticTests.test_intent_target_and_conflict) ... ok
+test_encoded_layouts (reframing_web_app.test_advanced.AdvancedTests.test_encoded_layouts) ... {'phase': '128', 'stage': 'diagnostic_completed', 'source_sha256': 'b03438dac32301185ff33c9e9ed800ab90cec69416a35d9faa2ee95a7ca5a73c', 'tracking_cache_sha256': 'afcae12cf06d76e6c3760618e6b970201cca179ed87c23dd51e5a61363d8d164', 'tracking_cache_reused': True, 'selection_override_sha256': None, 'layout_counts': {'fit_with_blur': 3, 'single_subject': 15}, 'config': {'method': 'adaptive', 'output_size': [1080, 1920], 'threshold': 0.65, 'alpha': 0.1, 'min_run': 15, 'allow_partial': True, 'allow_fallback': True, 'layout_policy': 'mixed', 'composition': 'single', 'effect': 'none'}, 'semantic_agent_executed': False, 'semantic_selection': None, 'production_execution_authorized': False, 'visual_quality_verified': False, 'elapsed_seconds': 2.9613282360000994}
+{'phase': '128', 'stage': 'diagnostic_completed', 'source_sha256': 'b03438dac32301185ff33c9e9ed800ab90cec69416a35d9faa2ee95a7ca5a73c', 'tracking_cache_sha256': 'afcae12cf06d76e6c3760618e6b970201cca179ed87c23dd51e5a61363d8d164', 'tracking_cache_reused': True, 'selection_override_sha256': None, 'layout_counts': {'fit_with_blur': 3, 'single_subject': 15}, 'config': {'method': 'adaptive', 'output_size': [1920, 1080], 'threshold': 0.65, 'alpha': 0.1, 'min_run': 15, 'allow_partial': True, 'allow_fallback': True, 'layout_policy': 'mixed', 'composition': 'single', 'effect': 'none'}, 'semantic_agent_executed': False, 'semantic_selection': None, 'production_execution_authorized': False, 'visual_quality_verified': False, 'elapsed_seconds': 3.120912440999973}
+{'phase': '128', 'stage': 'diagnostic_completed', 'source_sha256': 'b03438dac32301185ff33c9e9ed800ab90cec69416a35d9faa2ee95a7ca5a73c', 'tracking_cache_sha256': 'afcae12cf06d76e6c3760618e6b970201cca179ed87c23dd51e5a61363d8d164', 'tracking_cache_reused': True, 'selection_override_sha256': None, 'layout_counts': {'fit_with_blur': 3, 'single_subject': 15}, 'config': {'method': 'adaptive', 'output_size': [1080, 1080], 'threshold': 0.65, 'alpha': 0.1, 'min_run': 15, 'allow_partial': True, 'allow_fallback': True, 'layout_policy': 'mixed', 'composition': 'single', 'effect': 'none'}, 'semantic_agent_executed': False, 'semantic_selection': None, 'production_execution_authorized': False, 'visual_quality_verified': False, 'elapsed_seconds': 2.1521593080001367}
+{'phase': '128', 'stage': 'diagnostic_completed', 'source_sha256': 'b03438dac32301185ff33c9e9ed800ab90cec69416a35d9faa2ee95a7ca5a73c', 'tracking_cache_sha256': 'afcae12cf06d76e6c3760618e6b970201cca179ed87c23dd51e5a61363d8d164', 'tracking_cache_reused': True, 'selection_override_sha256': None, 'layout_counts': {'fit_with_blur': 3, 'single_subject': 15}, 'config': {'method': 'adaptive', 'output_size': [1080, 1350], 'threshold': 0.65, 'alpha': 0.1, 'min_run': 15, 'allow_partial': True, 'allow_fallback': True, 'layout_policy': 'mixed', 'composition': 'single', 'effect': 'none'}, 'semantic_agent_executed': False, 'semantic_selection': None, 'production_execution_authorized': False, 'visual_quality_verified': False, 'elapsed_seconds': 2.3728244020001057}
+{'phase': '128', 'stage': 'diagnostic_completed', 'source_sha256': 'b03438dac32301185ff33c9e9ed800ab90cec69416a35d9faa2ee95a7ca5a73c', 'tracking_cache_sha256': 'afcae12cf06d76e6c3760618e6b970201cca179ed87c23dd51e5a61363d8d164', 'tracking_cache_reused': True, 'selection_override_sha256': None, 'layout_counts': {'fit_with_blur': 3, 'single_subject': 15}, 'config': {'method': 'adaptive', 'output_size': [640, 480], 'threshold': 0.65, 'alpha': 0.1, 'min_run': 15, 'allow_partial': True, 'allow_fallback': True, 'layout_policy': 'mixed', 'composition': 'single', 'effect': 'none'}, 'semantic_agent_executed': False, 'semantic_selection': None, 'production_execution_authorized': False, 'visual_quality_verified': False, 'elapsed_seconds': 1.46709139099994}
+{'phase': '128', 'stage': 'diagnostic_completed', 'source_sha256': 'c928f8187dee3ebd0bffff5c0e6b7b61f3c7d7afa2aafa6270103c47319a3957', 'tracking_cache_sha256': '8d7ac4aecf2a16e1110dfd8cd62f2d4d58a4ba93ac809176aef5b1d7898bd911', 'tracking_cache_reused': True, 'selection_override_sha256': None, 'layout_counts': {'single_subject': 18}, 'config': {'method': 'adaptive', 'output_size': [1080, 1080], 'threshold': 0.65, 'alpha': 0.1, 'min_run': 15, 'allow_partial': True, 'allow_fallback': True, 'layout_policy': 'mixed', 'composition': 'single', 'effect': 'none'}, 'semantic_agent_executed': False, 'semantic_selection': {'target': 'red_shirt', 'method': 'torso_hsv_heuristic', 'scenes': [{'scene_id': 1, 'selected_track_id': 1, 'candidates': [{'track_id': 1, 'sample_frames': [0, 8, 17], 'score': 1.0, 'sample_scores': [1.0, 1.0, 1.0]}, {'track_id': 2, 'sample_frames': [0, 8, 17], 'score': 0.0, 'sample_scores': [0.0, 0.0, 0.0]}], 'minimum_score': 0.35, 'required_margin': 0.15, 'observed_margin': 1.0}], 'sampled_frames': 3, 'scored_crops': 6, 'identity_verified': False, 'scores_are_calibrated_probabilities': False}, 'production_execution_authorized': False, 'visual_quality_verified': False, 'elapsed_seconds': 1.7521804890000112}
+{'phase': '128', 'stage': 'diagnostic_completed', 'source_sha256': 'c928f8187dee3ebd0bffff5c0e6b7b61f3c7d7afa2aafa6270103c47319a3957', 'tracking_cache_sha256': '8d7ac4aecf2a16e1110dfd8cd62f2d4d58a4ba93ac809176aef5b1d7898bd911', 'tracking_cache_reused': True, 'selection_override_sha256': None, 'layout_counts': {'group_crop': 18}, 'config': {'method': 'advanced', 'composition': 'group', 'effect': 'none', 'output_size': [640, 360], 'threshold': 0.65, 'alpha': 0.1, 'min_run': 1, 'allow_partial': True, 'allow_fallback': False, 'layout_policy': 'mixed'}, 'semantic_agent_executed': False, 'semantic_selection': None, 'production_execution_authorized': False, 'visual_quality_verified': False, 'elapsed_seconds': 1.1501904450001348}
+{'phase': '128', 'stage': 'diagnostic_completed', 'source_sha256': 'c928f8187dee3ebd0bffff5c0e6b7b61f3c7d7afa2aafa6270103c47319a3957', 'tracking_cache_sha256': '8d7ac4aecf2a16e1110dfd8cd62f2d4d58a4ba93ac809176aef5b1d7898bd911', 'tracking_cache_reused': True, 'selection_override_sha256': None, 'layout_counts': {'split_screen': 18}, 'config': {'method': 'advanced', 'composition': 'split', 'effect': 'none', 'output_size': [360, 640], 'threshold': 0.65, 'alpha': 0.1, 'min_run': 1, 'allow_partial': True, 'allow_fallback': False, 'layout_policy': 'mixed'}, 'semantic_agent_executed': False, 'semantic_selection': None, 'production_execution_authorized': False, 'visual_quality_verified': False, 'elapsed_seconds': 1.1818352710001818}
+{'phase': '128', 'stage': 'diagnostic_completed', 'source_sha256': 'c928f8187dee3ebd0bffff5c0e6b7b61f3c7d7afa2aafa6270103c47319a3957', 'tracking_cache_sha256': '8d7ac4aecf2a16e1110dfd8cd62f2d4d58a4ba93ac809176aef5b1d7898bd911', 'tracking_cache_reused': True, 'selection_override_sha256': None, 'layout_counts': {'fit_with_black': 18}, 'config': {'method': 'advanced', 'composition': 'fit_black', 'effect': 'none', 'output_size': [640, 480], 'threshold': 0.65, 'alpha': 0.1, 'min_run': 1, 'allow_partial': True, 'allow_fallback': False, 'layout_policy': 'mixed'}, 'semantic_agent_executed': False, 'semantic_selection': None, 'production_execution_authorized': False, 'visual_quality_verified': False, 'elapsed_seconds': 1.3786757289999514}
+{'phase': '128', 'stage': 'diagnostic_completed', 'source_sha256': 'c928f8187dee3ebd0bffff5c0e6b7b61f3c7d7afa2aafa6270103c47319a3957', 'tracking_cache_sha256': '8d7ac4aecf2a16e1110dfd8cd62f2d4d58a4ba93ac809176aef5b1d7898bd911', 'tracking_cache_reused': True, 'selection_override_sha256': None, 'layout_counts': {'fit_with_blur': 18}, 'config': {'method': 'advanced', 'composition': 'fit_blur', 'effect': 'none', 'output_size': [360, 640], 'threshold': 0.65, 'alpha': 0.1, 'min_run': 1, 'allow_partial': True, 'allow_fallback': False, 'layout_policy': 'mixed'}, 'semantic_agent_executed': False, 'semantic_selection': None, 'production_execution_authorized': False, 'visual_quality_verified': False, 'elapsed_seconds': 1.2499661849999484}
+{'phase': '128', 'stage': 'diagnostic_completed', 'source_sha256': 'c928f8187dee3ebd0bffff5c0e6b7b61f3c7d7afa2aafa6270103c47319a3957', 'tracking_cache_sha256': '8d7ac4aecf2a16e1110dfd8cd62f2d4d58a4ba93ac809176aef5b1d7898bd911', 'tracking_cache_reused': True, 'selection_override_sha256': None, 'layout_counts': {'single_subject': 18}, 'config': {'method': 'adaptive', 'output_size': [640, 480], 'threshold': 0.65, 'alpha': 0.1, 'min_run': 1, 'allow_partial': True, 'allow_fallback': False, 'layout_policy': 'mixed', 'composition': 'single', 'effect': 'box_blur'}, 'semantic_agent_executed': False, 'semantic_selection': None, 'production_execution_authorized': False, 'visual_quality_verified': False, 'elapsed_seconds': 1.3182990860000245}ok
+test_group_split_fit_and_tampering (reframing_web_app.test_advanced.AdvancedTests.test_group_split_fit_and_tampering) ... ok
+test_image_render_and_mask (reframing_web_app.test_advanced.AdvancedTests.test_image_render_and_mask) ... ok
+test_intents_and_conflicts (reframing_web_app.test_advanced.AdvancedTests.test_intents_and_conflicts) ... ok
+test_fail_closed_and_no_audio (reframing_web_app.test_e2e.E2ETests.test_fail_closed_and_no_audio) ... Reframing job failed
+Traceback (most recent call last):
+  File "/workspace/scratch/df7e2d1cc0b9/phase129_build/reframing_web_app/app.py", line 101, in process
+    assert_ok(report["stage"]=="diagnostic_completed",report.get("error","Reframing blocked; inspect configuration."))
+  File "/workspace/scratch/df7e2d1cc0b9/phase129_build/reframing_web_app/app.py", line 43, in assert_ok
+    if not condition: raise ValueError(message)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: ValueError: Unresolved abstentions: no complete video authorized
+Reframing job failed
+Traceback (most recent call last):
+  File "/workspace/scratch/df7e2d1cc0b9/phase129_build/reframing_web_app/app.py", line 99, in process
+    report=run_pipeline(working,directory/"cache",MODEL,outdir,cfg["threshold"],cfg["alpha"],
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/df7e2d1cc0b9/phase129_build/reframing_web_app/backend/integrated_pipeline.py", line 30, in run_pipeline
+    overrides,semantic_evidence=select_semantic_tracks(source,cache,target,clip_model)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/df7e2d1cc0b9/phase129_build/reframing_web_app/backend/semantic_selection.py", line 139, in select_semantic_tracks
+    overrides,evidence=choose_from_scores(scene_tracks,scores,minimum,margin)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/df7e2d1cc0b9/phase129_build/reframing_web_app/backend/semantic_selection.py", line 115, in choose_from_scores
+    require(best["score"]>=minimum and sum(v>=minimum for v in best["sample_scores"])>=MIN_SAMPLES,
+  File "/workspace/scratch/df7e2d1cc0b9/phase129_build/reframing_web_app/backend/policy_geometry_validator.py", line 25, in require
+    raise ValueError(message)
+ValueError: Scene 1: requested subject was not confidently supported by samples.
+ok
+test_invalid_media_and_model_gating (reframing_web_app.test_e2e.E2ETests.test_invalid_media_and_model_gating) ... Reframing job failed
+Traceback (most recent call last):
+  File "/workspace/scratch/df7e2d1cc0b9/phase129_build/reframing_web_app/app.py", line 89, in process
+    quick_probe(original);original_hash=sha256(original);working=original
+    ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/df7e2d1cc0b9/phase129_build/reframing_web_app/app.py", line 51, in quick_probe
+    d=json.loads(command(["ffprobe","-v","error","-show_streams","-show_format","-of","json",source],30))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/df7e2d1cc0b9/phase129_build/reframing_web_app/app.py", line 47, in command
+    if p.returncode: raise ValueError(p.stderr[-1000:].strip() or "Media command failed")
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: [mov,mp4,m4a,3gp,3g2,mj2 @ 0x555f39d31000] moov atom not found
+/tmp/reframe-web-48u_1lnp/JDH10bMe6GBkLO15Wgf8SPPnh7d6aYdS/source.mp4: Invalid data found when processing input
+ok
+test_uploaded_prompt_matrix (reframing_web_app.test_e2e.E2ETests.test_uploaded_prompt_matrix) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 34.687s
+
+OK
+
+{'phase': '128', 'stage': 'blocked_or_failed', 'source_sha256': 'a503b1e20560b2694ce7e9f72f3a19eb098b4ca70d02e669ea3ca619e4c965e2', 'tracking_cache_sha256': 'a97207d4eaf1dc9bde43c8c3b8314d8e6cef2b2599db2aaa66cdf4b053f76d0a', 'tracking_cache_reused': True, 'selection_override_sha256': None, 'layout_counts': {'abstain': 18}, 'config': {'method': 'advanced', 'composition': 'group', 'effect': 'none', 'output_size': [1080, 1920], 'threshold': 0.65, 'alpha': 0.1, 'min_run': 15, 'allow_partial': True, 'allow_fallback': False, 'layout_policy': 'mixed'}, 'semantic_agent_executed': False, 'semantic_selection': None, 'production_execution_authorized': False, 'visual_quality_verified': False, 'error': 'ValueError: Unresolved abstentions: no complete video authorized', 'elapsed_seconds': 0.14407113499987645}
+{'phase': '128', 'stage': 'diagnostic_completed', 'source_sha256': 'a503b1e20560b2694ce7e9f72f3a19eb098b4ca70d02e669ea3ca619e4c965e2', 'tracking_cache_sha256': 'a97207d4eaf1dc9bde43c8c3b8314d8e6cef2b2599db2aaa66cdf4b053f76d0a', 'tracking_cache_reused': True, 'selection_override_sha256': None, 'layout_counts': {'fit_with_black': 18}, 'config': {'method': 'advanced', 'composition': 'fit_black', 'effect': 'none', 'output_size': [640, 480], 'threshold': 0.65, 'alpha': 0.1, 'min_run': 15, 'allow_partial': True, 'allow_fallback': False, 'layout_policy': 'mixed'}, 'semantic_agent_executed': False, 'semantic_selection': None, 'production_execution_authorized': False, 'visual_quality_verified': False, 'elapsed_seconds': 1.109653549000086}
+{'phase': '128', 'stage': 'diagnostic_completed', 'source_sha256': 'c928f8187dee3ebd0bffff5c0e6b7b61f3c7d7afa2aafa6270103c47319a3957', 'tracking_cache_sha256': '8d7ac4aecf2a16e1110dfd8cd62f2d4d58a4ba93ac809176aef5b1d7898bd911', 'tracking_cache_reused': True, 'selection_override_sha256': None, 'layout_counts': {'group_crop': 18}, 'config': {'method': 'advanced', 'composition': 'group', 'effect': 'none', 'output_size': [640, 360], 'threshold': 0.65, 'alpha': 0.1, 'min_run': 15, 'allow_partial': True, 'allow_fallback': False, 'layout_policy': 'mixed'}, 'semantic_agent_executed': False, 'semantic_selection': None, 'production_execution_authorized': False, 'visual_quality_verified': False, 'elapsed_seconds': 1.249820905999968}
+{'phase': '128', 'stage': 'diagnostic_completed', 'source_sha256': 'c928f8187dee3ebd0bffff5c0e6b7b61f3c7d7afa2aafa6270103c47319a3957', 'tracking_cache_sha256': '8d7ac4aecf2a16e1110dfd8cd62f2d4d58a4ba93ac809176aef5b1d7898bd911', 'tracking_cache_reused': True, 'selection_override_sha256': None, 'layout_counts': {'split_screen': 18}, 'config': {'method': 'advanced', 'composition': 'split', 'effect': 'none', 'output_size': [360, 640], 'threshold': 0.65, 'alpha': 0.1, 'min_run': 15, 'allow_partial': True, 'allow_fallback': False, 'layout_policy': 'mixed'}, 'semantic_agent_executed': False, 'semantic_selection': None, 'production_execution_authorized': False, 'visual_quality_verified': False, 'elapsed_seconds': 1.276372973999969}
+{'phase': '128', 'stage': 'diagnostic_completed', 'source_sha256': 'c928f8187dee3ebd0bffff5c0e6b7b61f3c7d7afa2aafa6270103c47319a3957', 'tracking_cache_sha256': '8d7ac4aecf2a16e1110dfd8cd62f2d4d58a4ba93ac809176aef5b1d7898bd911', 'tracking_cache_reused': True, 'selection_override_sha256': None, 'layout_counts': {'fit_with_black': 18}, 'config': {'method': 'advanced', 'composition': 'fit_black', 'effect': 'none', 'output_size': [640, 480], 'threshold': 0.65, 'alpha': 0.1, 'min_run': 15, 'allow_partial': True, 'allow_fallback': False, 'layout_policy': 'mixed'}, 'semantic_agent_executed': False, 'semantic_selection': None, 'production_execution_authorized': False, 'visual_quality_verified': False, 'elapsed_seconds': 1.3260580339999706}
+{'phase': '128', 'stage': 'diagnostic_completed', 'source_sha256': 'c928f8187dee3ebd0bffff5c0e6b7b61f3c7d7afa2aafa6270103c47319a3957', 'tracking_cache_sha256': '8d7ac4aecf2a16e1110dfd8cd62f2d4d58a4ba93ac809176aef5b1d7898bd911', 'tracking_cache_reused': True, 'selection_override_sha256': None, 'layout_counts': {'fit_with_blur': 18}, 'config': {'method': 'advanced', 'composition': 'fit_blur', 'effect': 'none', 'output_size': [360, 640], 'threshold': 0.65, 'alpha': 0.1, 'min_run': 15, 'allow_partial': True, 'allow_fallback': False, 'layout_policy': 'mixed'}, 'semantic_agent_executed': False, 'semantic_selection': None, 'production_execution_authorized': False, 'visual_quality_verified': False, 'elapsed_seconds': 1.2981244719999268}
+{'phase': '128', 'stage': 'diagnostic_completed', 'source_sha256': 'c928f8187dee3ebd0bffff5c0e6b7b61f3c7d7afa2aafa6270103c47319a3957', 'tracking_cache_sha256': '8d7ac4aecf2a16e1110dfd8cd62f2d4d58a4ba93ac809176aef5b1d7898bd911', 'tracking_cache_reused': True, 'selection_override_sha256': None, 'layout_counts': {'single_subject': 18}, 'config': {'method': 'adaptive', 'output_size': [640, 480], 'threshold': 0.65, 'alpha': 0.1, 'min_run': 15, 'allow_partial': True, 'allow_fallback': False, 'layout_policy': 'mixed', 'composition': 'single', 'effect': 'box_blur'}, 'semantic_agent_executed': False, 'semantic_selection': {'target': 'red_shirt', 'method': 'torso_hsv_heuristic', 'scenes': [{'scene_id': 1, 'selected_track_id': 1, 'candidates': [{'track_id': 1, 'sample_frames': [0, 8, 17], 'score': 1.0, 'sample_scores': [1.0, 1.0, 1.0]}, {'track_id': 2, 'sample_frames': [0, 8, 17], 'score': 0.0, 'sample_scores': [0.0, 0.0, 0.0]}], 'minimum_score': 0.35, 'required_margin': 0.15, 'observed_margin': 1.0}], 'sampled_frames': 3, 'scored_crops': 6, 'identity_verified': False, 'scores_are_calibrated_probabilities': False}, 'production_execution_authorized': False, 'visual_quality_verified': False, 'elapsed_seconds': 1.3063130200000614}
+{
+  "timestamp_utc": "2026-12-17T10:40:28.212276+00:00",
+  "phase": "129",
+  "test_modules": [
+    "reframing_web_app.test_formats",
+    "reframing_web_app.test_instructions",
+    "reframing_web_app.test_app",
+    "reframing_web_app.test_semantic",
+    "reframing_web_app.test_advanced",
+    "reframing_web_app.test_e2e"
+  ],
+  "python_tests_run": 26,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "python_passed": true,
+  "node_mock_dom": {
+    "status": "passed",
+    "stdout": "UI state test passed: review gating, applied values, stale rejection, parser error, manual mode, invalid size.\n",
+    "stderr": ""
+  },
+  "seconds": 35.226365835000024,
+  "synthetic_fixture_tracking": true,
+  "real_yolo_clip_sam_inference_verified": false,
+  "real_browser_visual_verified": false,
+  "public_deployment_authorized": false,
+  "validation_passed": true
+}

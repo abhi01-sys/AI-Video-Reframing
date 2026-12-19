@@ -1,0 +1,20 @@
+test_ablation (__main__.Tests.test_ablation) ... ok
+test_cache_duplicate_track (__main__.Tests.test_cache_duplicate_track) ... ok
+test_constrained_crop (__main__.Tests.test_constrained_crop) ... ok
+test_hash_validation (__main__.Tests.test_hash_validation) ... ok
+test_legacy_metadata (__main__.Tests.test_legacy_metadata) ... ok
+test_media_benchmark_integration_documentation (__main__.Tests.test_media_benchmark_integration_documentation) ... clip0.mp4: completed
+clip1.mp4: completed
+ok
+test_mixed_vs_hold (__main__.Tests.test_mixed_vs_hold) ... ok
+test_override (__main__.Tests.test_override) ... ok
+test_pairing (__main__.Tests.test_pairing) ... ok
+test_permission (__main__.Tests.test_permission) ... ok
+test_reference_hash (__main__.Tests.test_reference_hash) ... ok
+test_strict_blocks (__main__.Tests.test_strict_blocks) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 3.410s
+
+OK
+{'phase': '123', 'stage': 'diagnostic_completed', 'source_sha256': 'b03438dac32301185ff33c9e9ed800ab90cec69416a35d9faa2ee95a7ca5a73c', 'tracking_cache_sha256': 'eeff6de3654ac6be5fcbe2547da4d2403c7fed404af4e4ca1af0d6a53e00e39a', 'tracking_cache_reused': True, 'selection_override_sha256': None, 'layout_counts': {'fit_with_blur': 3, 'single_subject': 15}, 'config': {'method': 'adaptive', 'threshold': 0.65, 'alpha': 0.1, 'min_run': 15, 'allow_partial': True, 'allow_fallback': True, 'layout_policy': 'mixed'}, 'semantic_agent_executed': False, 'production_execution_authorized': False, 'visual_quality_verified': False, 'elapsed_seconds': 2.51866516400014}

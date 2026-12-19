@@ -1,0 +1,28 @@
+{
+  "timestamp_utc": "2026-12-17T10:40:28.212276+00:00",
+  "phase": "129",
+  "test_modules": [
+    "reframing_web_app.test_formats",
+    "reframing_web_app.test_instructions",
+    "reframing_web_app.test_app",
+    "reframing_web_app.test_semantic",
+    "reframing_web_app.test_advanced",
+    "reframing_web_app.test_e2e"
+  ],
+  "python_tests_run": 26,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "python_passed": true,
+  "node_mock_dom": {
+    "status": "passed",
+    "stdout": "UI state test passed: review gating, applied values, stale rejection, parser error, manual mode, invalid size.\n",
+    "stderr": ""
+  },
+  "seconds": 35.226365835000024,
+  "synthetic_fixture_tracking": true,
+  "real_yolo_clip_sam_inference_verified": false,
+  "real_browser_visual_verified": false,
+  "public_deployment_authorized": false,
+  "validation_passed": true
+}

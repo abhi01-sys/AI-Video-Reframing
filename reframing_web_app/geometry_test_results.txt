@@ -1,0 +1,10 @@
+test_dimensions (__main__.FormatTests.test_dimensions) ... ok
+test_exact_crop_on_mixed_sources (__main__.FormatTests.test_exact_crop_on_mixed_sources) ... ok
+test_render_crop_and_fit (__main__.FormatTests.test_render_crop_and_fit) ... ok
+test_tampering_rejected (__main__.FormatTests.test_tampering_rejected) ... ok
+test_unavailable_exact_crop (__main__.FormatTests.test_unavailable_exact_crop) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.202s
+
+OK

@@ -1,0 +1,17 @@
+test_audit_hash_error (__main__.QualityTests.test_audit_hash_error) ... ok
+test_audit_segment_error (__main__.QualityTests.test_audit_segment_error) ... ok
+test_baseline_index_error (__main__.QualityTests.test_baseline_index_error) ... ok
+test_baseline_tampered_center (__main__.QualityTests.test_baseline_tampered_center) ... ok
+test_coverage (__main__.QualityTests.test_coverage) ... ok
+test_fidelity (__main__.QualityTests.test_fidelity) ... ok
+test_matched (__main__.QualityTests.test_matched) ... ok
+test_media_review_smoke (__main__.QualityTests.test_media_review_smoke) ... ok
+test_motion_pairs (__main__.QualityTests.test_motion_pairs) ... ok
+test_no_overclaim (__main__.QualityTests.test_no_overclaim) ... ok
+test_transitions (__main__.QualityTests.test_transitions) ... ok
+test_unknown_not_zero (__main__.QualityTests.test_unknown_not_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 1.280s
+
+OK

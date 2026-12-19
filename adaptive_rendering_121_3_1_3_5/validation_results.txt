@@ -1,0 +1,244 @@
+test_abstain (__main__.FrameTests.test_abstain) ... ok
+test_authorization (__main__.FrameTests.test_authorization) ... ok
+test_bad_boxes (__main__.FrameTests.test_bad_boxes) ... ok
+test_bad_image (__main__.FrameTests.test_bad_image) ... ok
+test_below_threshold (__main__.FrameTests.test_below_threshold) ... ok
+test_fallback_blocked (__main__.FrameTests.test_fallback_blocked) ... ok
+test_fallback_no_fake_visibility (__main__.FrameTests.test_fallback_no_fake_visibility) ... ok
+test_fallback_not_full_source (__main__.FrameTests.test_fallback_not_full_source) ... ok
+test_fallback_retains_foreground (__main__.FrameTests.test_fallback_retains_foreground) ... ok
+test_missing_bbox (__main__.FrameTests.test_missing_bbox) ... ok
+test_partial_crop_pixels (__main__.FrameTests.test_partial_crop_pixels) ... ok
+test_strict_accepts_contained (__main__.FrameTests.test_strict_accepts_contained) ... ok
+test_strict_rejects_partial (__main__.FrameTests.test_strict_rejects_partial) ... ok
+test_tampered_visibility (__main__.FrameTests.test_tampered_visibility) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.061s
+
+OK
+All upstream configurations passed: 18
+[
+  {
+    "policy": "strict",
+    "alpha": 0.1,
+    "counts": {
+      "abstain": 287,
+      "crop_candidate": 76
+    },
+    "complete_renderable": false
+  },
+  {
+    "policy": "strict",
+    "alpha": 0.2,
+    "counts": {
+      "abstain": 287,
+      "crop_candidate": 76
+    },
+    "complete_renderable": false
+  },
+  {
+    "policy": "strict",
+    "alpha": 0.25,
+    "counts": {
+      "abstain": 287,
+      "crop_candidate": 76
+    },
+    "complete_renderable": false
+  },
+  {
+    "policy": "strict",
+    "alpha": 0.3,
+    "counts": {
+      "abstain": 287,
+      "crop_candidate": 76
+    },
+    "complete_renderable": false
+  },
+  {
+    "policy": "strict",
+    "alpha": 0.5,
+    "counts": {
+      "abstain": 287,
+      "crop_candidate": 76
+    },
+    "complete_renderable": false
+  },
+  {
+    "policy": "strict",
+    "alpha": 1.0,
+    "counts": {
+      "abstain": 287,
+      "crop_candidate": 76
+    },
+    "complete_renderable": false
+  },
+  {
+    "policy": "balanced",
+    "alpha": 0.1,
+    "counts": {
+      "abstain": 214,
+      "crop_candidate": 149
+    },
+    "complete_renderable": false
+  },
+  {
+    "policy": "balanced",
+    "alpha": 0.2,
+    "counts": {
+      "abstain": 214,
+      "crop_candidate": 149
+    },
+    "complete_renderable": false
+  },
+  {
+    "policy": "balanced",
+    "alpha": 0.25,
+    "counts": {
+      "abstain": 214,
+      "crop_candidate": 149
+    },
+    "complete_renderable": false
+  },
+  {
+    "policy": "balanced",
+    "alpha": 0.3,
+    "counts": {
+      "abstain": 214,
+      "crop_candidate": 149
+    },
+    "complete_renderable": false
+  },
+  {
+    "policy": "balanced",
+    "alpha": 0.5,
+    "counts": {
+      "abstain": 214,
+      "crop_candidate": 149
+    },
+    "complete_renderable": false
+  },
+  {
+    "policy": "balanced",
+    "alpha": 1.0,
+    "counts": {
+      "abstain": 214,
+      "crop_candidate": 149
+    },
+    "complete_renderable": false
+  },
+  {
+    "policy": "flexible",
+    "alpha": 0.1,
+    "counts": {
+      "fallback_candidate": 33,
+      "crop_candidate": 330
+    },
+    "complete_renderable": true
+  },
+  {
+    "policy": "flexible",
+    "alpha": 0.2,
+    "counts": {
+      "fallback_candidate": 33,
+      "crop_candidate": 330
+    },
+    "complete_renderable": true
+  },
+  {
+    "policy": "flexible",
+    "alpha": 0.25,
+    "counts": {
+      "fallback_candidate": 33,
+      "crop_candidate": 330
+    },
+    "complete_renderable": true
+  },
+  {
+    "policy": "flexible",
+    "alpha": 0.3,
+    "counts": {
+      "fallback_candidate": 33,
+      "crop_candidate": 330
+    },
+    "complete_renderable": true
+  },
+  {
+    "policy": "flexible",
+    "alpha": 0.5,
+    "counts": {
+      "fallback_candidate": 33,
+      "crop_candidate": 330
+    },
+    "complete_renderable": true
+  },
+  {
+    "policy": "flexible",
+    "alpha": 1.0,
+    "counts": {
+      "fallback_candidate": 33,
+      "crop_candidate": 330
+    },
+    "complete_renderable": true
+  }
+]
+{
+  "phase": "121.3.1.3.5.5",
+  "diagnostic_execution_passed": true,
+  "diagnostic_rendering_verified": true,
+  "policy": "flexible",
+  "alpha": 0.1,
+  "threshold": 0.65,
+  "frames_written": 18,
+  "decision_counts": {
+    "crop_candidate": 15,
+    "fallback_candidate": 3
+  },
+  "dropped_frames": 0,
+  "segments": [],
+  "render_seconds": 0.24357946000003494,
+  "elapsed_seconds": 2.301917543000002,
+  "source_hash_matches_expected": true,
+  "source_identity_verified": false,
+  "output": "[temporary synthetic test output, removed after verification]",
+  "output_audio_verification": {
+    "phase": "121.3.1.3.5.6",
+    "output_video_verified": true,
+    "source_preserved": true,
+    "frames_verified": 18,
+    "fps": 30.0,
+    "width": 1080,
+    "height": 1920,
+    "duration_seconds": 0.6,
+    "video_codec": "h264",
+    "video_content_unchanged_by_mux": true,
+    "audio_status": "preserved",
+    "audio_present": true,
+    "audio_preserved": true,
+    "stream_timing_verified": true,
+    "audio_streams": [
+      {
+        "codec": "aac",
+        "packets": 30,
+        "payload_sha256_match": true,
+        "timing_match": true,
+        "sample_rate": "48000",
+        "channels": 1
+      }
+    ],
+    "video_stream": {
+      "codec": "h264",
+      "packets": 18,
+      "payload_sha256_match": true,
+      "timing_match": true,
+      "sample_rate": null,
+      "channels": null
+    },
+    "source_sha256": "b03438dac32301185ff33c9e9ed800ab90cec69416a35d9faa2ee95a7ca5a73c",
+    "output_sha256": "61d4f28fc528d4d2446e5c0df1029693b1a223f8269b1a4dab9e2da20d4b4e61",
+    "production_execution_authorized": false,
+    "rendering_verified": false
+  },
+  "production_execution_authorized": false,
+  "rendering_verified": false
+}
